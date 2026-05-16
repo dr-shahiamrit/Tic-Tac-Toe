@@ -1,0 +1,7 @@
+services:
+  react-app:
+    build: .
+    ports:
+      - "11016:3000"
+    stdin_open: true
+    tty: true
